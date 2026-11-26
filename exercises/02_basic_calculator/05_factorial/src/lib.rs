@@ -10,6 +10,11 @@
 //
 // Use only what you learned! No loops yet, so you'll have to use recursion!
 
+fn factorial(i: u32) -> u32 {
+    if i <= 1 {return 1;}
+    return i * factorial(i - 1);
+}
+
 #[cfg(test)]
 mod tests {
     use crate::factorial;
