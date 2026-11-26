@@ -1,6 +1,9 @@
 mod helpers {
     // TODO: Make this code compile, either by adding a `use` statement or by using
     //  the appropriate path to refer to the `Ticket` struct.
+    // use super::Ticket;  // Alternatively qualify all below Ticket calls
+    // use crate::Ticket;  // Another alternative - absolute path
+    use crate::*;  // Wildcard import of all names
 
     fn create_todo_ticket(title: String, description: String) -> Ticket {
         Ticket::new(title, description, "To-Do".into())
