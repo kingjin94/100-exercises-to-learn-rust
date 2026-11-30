@@ -12,11 +12,11 @@ pub struct Ticket {
 
 impl Ticket {
     pub fn title(&self) -> &str {
-        todo!()
+        str::trim(&self.title)  // some string functionality is in str (the string slice class)
     }
 
     pub fn description(&self) -> &str {
-        todo!()
+        &self.description.trim_start().trim_end()
     }
 }
 
