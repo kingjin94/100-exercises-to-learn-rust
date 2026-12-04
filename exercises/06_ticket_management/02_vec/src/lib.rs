@@ -15,7 +15,14 @@ pub fn fibonacci(n: u32) -> u32 {
     //
     // Hint: use a `Vec` to memoize the results you have already calculated
     // so that you don't have to recalculate them several times.
-    todo!()
+    let mut fibs = Vec::with_capacity(n as usize + 2);
+    fibs.push(0);
+    fibs.push(1);
+    if n < 2 { return fibs[n as usize]; }
+    for i in 2..((n as usize)+1) {
+        fibs.push(fibs[i-1] + fibs[i-2]);
+    }
+    *fibs.last().expect("implement error".into())
 }
 
 #[cfg(test)]
